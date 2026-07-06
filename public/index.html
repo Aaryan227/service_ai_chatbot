@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApexDigital | Premium Web, App, SEO & Marketing Solutions</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons for premium modern iconography -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+  <!-- Dynamic Neon Background Blobs -->
+  <div class="blob-container">
+    <div class="blob blob-purple"></div>
+    <div class="blob blob-cyan"></div>
+    <div class="blob blob-pink"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <div class="logo-icon"><i data-lucide="zap"></i></div>
+        <span class="logo-text">Apex<span>Digital</span></span>
+      </div>
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#contact" class="btn btn-nav">Start Project</a>
+      </div>
+      <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="section-container">
+      <div class="hero-content">
+        <div class="badge-new">
+          <span class="badge-dot"></span> Next-Gen Digital Agency
+        </div>
+        <h1>Architecting Premium <span class="text-gradient">Digital Experiences</span></h1>
+        <p class="hero-subtitle">We design and engineer bespoke web platforms, mobile applications, search authority, and marketing campaigns that accelerate global brand growth.</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">Explore Services</a>
+          <button id="talk-assistant-btn" class="btn btn-secondary"><i data-lucide="message-square" class="btn-icon"></i> Talk to AI Assistant</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="glass-hero-card">
+          <div class="card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="card-title">Project_Metrics.json</span>
+          </div>
+          <div class="card-body">
+            <pre><code>{
+  <span class="json-key">"client"</span>: <span class="json-val">"ApexDigital"</span>,
+  <span class="json-key">"performance"</span>: <span class="json-val">"99%"</span>,
+  <span class="json-key">"growth"</span>: <span class="json-val">"+324% Organic"</span>,
+  <span class="json-key">"services"</span>: [
+    <span class="json-val">"Web"</span>, <span class="json-val">"App"</span>, <span class="json-val">"SEO"</span>, <span class="json-val">"Marketing"</span>
+  ],
+  <span class="json-key">"ai_integration"</span>: <span class="json-val">"Ollama Active"</span>
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="section-container">
+      <div class="section-header">
+        <h2>Our Core <span class="text-gradient">Services</span></h2>
+        <p>Expertise tailored to push technological and creative boundaries.</p>
+      </div>
+      <div class="services-grid">
+        <!-- Service 1: Website -->
+        <div class="service-card" data-service="website">
+          <div class="service-icon"><i data-lucide="globe"></i></div>
+          <h3>Website Development</h3>
+          <p>High-performance, pixel-perfect, and fully interactive custom websites built for rapid loading speeds and maximum engagement.</p>
+          <span class="service-learn-more">Learn more with AI <i data-lucide="arrow-right"></i></span>
+        </div>
+        <!-- Service 2: Application -->
+        <div class="service-card" data-service="application">
+          <div class="service-icon"><i data-lucide="smartphone"></i></div>
+          <h3>Application Development</h3>
+          <p>Cross-platform iOS & Android mobile applications and scalable SaaS web systems designed with flawless user interfaces.</p>
+          <span class="service-learn-more">Learn more with AI <i data-lucide="arrow-right"></i></span>
+        </div>
+        <!-- Service 3: SEO -->
+        <div class="service-card" data-service="seo">
+          <div class="service-icon"><i data-lucide="trending-up"></i></div>
+          <h3>SEO Optimization</h3>
+          <p>Deep technical site audits, semantic keyword targeting, and authority building to propel your pages to position zero on search engine indexes.</p>
+          <span class="service-learn-more">Learn more with AI <i data-lucide="arrow-right"></i></span>
+        </div>
+        <!-- Service 4: Digital Marketing -->
+        <div class="service-card" data-service="digital marketing">
+          <div class="service-icon"><i data-lucide="megaphone"></i></div>
+          <h3>Digital Marketing</h3>
+          <p>Highly targeted paid acquisition, social advertising funnels, and precision analytics to maximize customer acquisition and campaign ROAS.</p>
+          <span class="service-learn-more">Learn more with AI <i data-lucide="arrow-right"></i></span>
+        </div>
+        <!-- Service 5: Marketing -->
+        <div class="service-card" data-service="marketing">
+          <div class="service-icon"><i data-lucide="layers"></i></div>
+          <h3>Brand Marketing</h3>
+          <p>Cohesive strategy architectures, messaging positioning frameworks, visual identities, and collateral assets that command absolute authority.</p>
+          <span class="service-learn-more">Learn more with AI <i data-lucide="arrow-right"></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-glow-box">
+            <span class="large-num">24/7</span>
+            <span class="num-label">AI Integration Support</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <h2>Pioneering the Future of <span class="text-gradient">Customer Success</span></h2>
+          <p>We blend software craftsmanship with cognitive AI technologies. By integrating local LLMs like Ollama into our workflows, we allow brand systems to learn and respond to visitor enquiries instantly, locally, and securely.</p>
+          <ul class="about-list">
+            <li><i data-lucide="check-circle" class="list-icon"></i> Instant response cycles with zero external data leaks.</li>
+            <li><i data-lucide="check-circle" class="list-icon"></i> Tailored context injection for bespoke customer guidance.</li>
+            <li><i data-lucide="check-circle" class="list-icon"></i> Dynamic service discovery engines built directly into your web interface.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <div class="logo">
+          <div class="logo-icon"><i data-lucide="zap"></i></div>
+          <span class="logo-text">Apex<span>Digital</span></span>
+        </div>
+        <p>Designing modern applications for forward-thinking enterprises.</p>
+      </div>
+      <div class="footer-copyright">
+        <p>&copy; 2026 ApexDigital. Engineered with passion and artificial intelligence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CHATBOT WIDGET ==================== -->
+  <div class="chatbot-wrapper" id="chatbot-wrapper">
+    <!-- Chat Launcher Button (AI Assistant Logo) -->
+    <button class="chat-launcher" id="chat-launcher" aria-label="Open Chat Assistant">
+      <div class="launcher-avatar">
+        <div class="avatar-glow"></div>
+        <i data-lucide="bot" class="icon-bot"></i>
+        <i data-lucide="x" class="icon-close"></i>
+      </div>
+      <span class="pulse-ring"></span>
+      <!-- Mini Notification Badge -->
+      <span class="badge-alert"></span>
+    </button>
+
+    <!-- Chat Window Container -->
+    <div class="chat-window" id="chat-window">
+      <!-- Chat Header -->
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="bot-status-container">
+            <div class="bot-avatar">
+              <i data-lucide="bot"></i>
+            </div>
+            <div class="status-dot-wrapper">
+              <span class="status-dot pulsing" id="status-dot"></span>
+            </div>
+          </div>
+          <div>
+            <h4 class="bot-name">ApexBot AI</h4>
+            <span class="status-text" id="status-text">Connecting...</span>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="chat-action-btn" id="refresh-chat-btn" title="Restart Conversation">
+            <i data-lucide="refresh-cw"></i>
+          </button>
+          <button class="chat-action-btn" id="close-chat-btn" title="Close Chat">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Chat Messages History -->
+      <div class="chat-messages" id="chat-messages">
+        <!-- Messages will be dynamically rendered here by app.js -->
+        <div class="welcome-card" id="welcome-card">
+          <i data-lucide="sparkles" class="welcome-icon"></i>
+          <h3>Discover Our Services</h3>
+          <p>Tap my logo or send a message below to start a dynamic conversation powered by local AI.</p>
+          <button class="btn btn-primary btn-sm" id="welcome-chat-trigger">Tap Logo to Greet</button>
+        </div>
+      </div>
+
+      <!-- Chat Input Field -->
+      <form class="chat-input-area" id="chat-form">
+        <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off" required>
+        <button type="submit" id="send-chat-btn" aria-label="Send message">
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript application script -->
+  <script src="app.js"></script>
+</body>
+</html>

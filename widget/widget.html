@@ -1,0 +1,62 @@
+<!-- ==================== APEXBOT AI WIDGET START ==================== -->
+<div class="apx-bot-wrapper" id="apx-bot-wrapper">
+  <!-- Floating Chat Launcher (AI assistant logo) -->
+  <button class="apx-launcher" id="apx-launcher" aria-label="Open Chat Assistant">
+    <div class="apx-launcher-avatar">
+      <div class="apx-avatar-glow"></div>
+      <i data-lucide="bot" class="apx-icon-bot"></i>
+      <i data-lucide="x" class="apx-icon-close"></i>
+    </div>
+    <span class="apx-pulse-ring"></span>
+    <span class="apx-badge-alert"></span>
+  </button>
+
+  <!-- Chat Window -->
+  <div class="apx-chat-window" id="apx-chat-window">
+    <!-- Chat Header -->
+    <div class="apx-chat-header">
+      <div class="apx-header-info">
+        <div class="apx-status-container">
+          <div class="apx-bot-avatar">
+            <i data-lucide="bot"></i>
+          </div>
+          <div class="apx-status-dot-wrapper">
+            <span class="apx-status-dot apx-pulsing" id="apx-status-dot"></span>
+          </div>
+        </div>
+        <div>
+          <h4 class="apx-bot-name">ApexBot AI</h4>
+          <span class="apx-status-text" id="apx-status-text">Connecting...</span>
+        </div>
+      </div>
+      <div class="apx-header-actions">
+        <button class="apx-action-btn" id="apx-refresh-btn" title="Restart Conversation">
+          <i data-lucide="refresh-cw"></i>
+        </button>
+        <button class="apx-action-btn" id="apx-close-btn" title="Close Chat">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Chat Message Container -->
+    <div class="apx-chat-messages" id="apx-chat-messages">
+      <!-- Welcome Intro Card -->
+      <div class="apx-welcome-card" id="apx-welcome-card">
+        <i data-lucide="sparkles" class="apx-welcome-icon"></i>
+        <h3>Apex Assistant</h3>
+        <p>Click my logo or click the button below to start a conversation powered by local Ollama AI.</p>
+        <button class="apx-btn-primary" id="apx-welcome-trigger">Talk to Assistant</button>
+      </div>
+    </div>
+
+    <!-- Text Input Area -->
+    <form class="apx-input-area" id="apx-chat-form">
+      <input type="text" id="apx-chat-input" placeholder="Type a message..." autocomplete="off" required>
+      <button type="submit" id="apx-send-btn" aria-label="Send message">
+        <i data-lucide="send"></i>
+      </button>
+    </form>
+  </div>
+</div>
+<!-- ==================== APEXBOT AI WIDGET END ==================== -->

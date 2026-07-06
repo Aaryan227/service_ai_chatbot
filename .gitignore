@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Node.js dependencies
+node_modules/
+
+# Local databases
+*.db
+*.db-journal
+*.sqlite
+
+# Generated PDF inquiries
+widget/inquiries_pdf/
+inquiries_pdf/
+
+# OS and IDE specific files
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
